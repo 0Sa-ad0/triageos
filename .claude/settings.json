@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "permissions": {
+    "allow": [
+      "Bash(git status)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git branch*)",
+      "Bash(git show*)",
+      "Bash(cat *)",
+      "Bash(ls *)",
+      "Bash(find *)",
+      "Bash(grep *)",
+      "Bash(node --version)",
+      "Bash(npm run watch)",
+      "Bash(npm start)",
+      "Bash(npm test*)",
+      "Bash(python manage.py check)",
+      "Bash(python manage.py showmigrations)",
+      "Bash(python manage.py sqlmigrate*)",
+      "Bash(python manage.py shell*)",
+      "Bash(python manage.py test*)",
+      "Bash(pytest*)",
+      "Bash(pip list)",
+      "Bash(pip show*)",
+      "Bash(django-admin version)"
+    ],
+    "deny": [
+      "Bash(git push*)",
+      "Bash(git reset --hard*)",
+      "Bash(rm -rf *)",
+      "Bash(DROP *)",
+      "Bash(DELETE FROM * WHERE 1=1)",
+      "Bash(python manage.py flush)",
+      "Bash(python manage.py migrate --fake-all)"
+    ]
+  },
+  "cleanupPeriodDays": 30,
+  "includeCoAuthoredBy": true,
+  "hasAcknowledgedCostThreshold": true,
+  "autoUpdaterStatus": "enabled"
+}

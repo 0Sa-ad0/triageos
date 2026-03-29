@@ -1,0 +1,5 @@
+# Private files — do not push
+cv_*.tex
+cv_*.pdf
+email_*.md
+*.pdf
